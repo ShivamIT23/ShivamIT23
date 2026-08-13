@@ -28,8 +28,6 @@
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
--->
-
 # 👋 Hi, I'm Shivam Gupta
 
 ### Full-Stack Developer · Founder at OpnixLabs
