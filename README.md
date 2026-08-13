@@ -150,11 +150,9 @@ We work on:
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=ShivamIt23\&theme=dark\&hide_border=false\&include_all_commits=true\&count_private=true)
+![Shivam's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShivamIT23&show_icons=true&theme=dark&hide_border=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=ShivamIT23\&theme=dark\&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamIt23\&theme=dark\&hide_border=false\&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamIT23&layout=compact&theme=dark&hide_border=true)
 
 ---
 
