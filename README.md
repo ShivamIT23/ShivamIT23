@@ -178,12 +178,11 @@ We work on:
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
-![Shivam's GitHub stats](https://github-readme-stats.vercel.app/api?username=ShivamIT23&show_icons=true&theme=dark&hide_border=true)
+[![GitHub](https://img.shields.io/badge/GitHub-ShivamIT23-181717?style=for-the-badge&logo=github)](https://github.com/ShivamIT23)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ShivamIT23&layout=compact&theme=dark&hide_border=true)
-
+I build and maintain projects across full-stack development, backend systems, real-time applications, and cloud infrastructure.
 ---
 
 ### 💡 Building software, one problem at a time.
