@@ -124,6 +124,10 @@ I enjoy working across the entire stack — from designing user interfaces and A
 
 ---
 
+https://streak-stats.demolab.com/?user=ShivamIT23&theme=light&hide_border=true
+
+--- 
+
 ## 🔥 Featured Projects
 
 ### 🎓 Real-Time Classroom Platform
